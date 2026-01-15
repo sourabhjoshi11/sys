@@ -16,6 +16,6 @@ class Expense(Base):
     amount = Column(Integer)
     category = Column(String)
     notes = Column(String)
-    date = Column(Date)
+    
 
 

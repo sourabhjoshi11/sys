@@ -8,6 +8,7 @@ class User(Base):
     name = Column(String)
     email = Column(String, unique=True, index=True)
     password = Column(String)
+    user_name = Column(String, unique=True, index=True)
 
 class Expense(Base):
     __tablename__ = "expenses"
@@ -16,6 +17,9 @@ class Expense(Base):
     amount = Column(Integer)
     category = Column(String)
     notes = Column(String)
+    reciept_image = Column(String)
+
+
     
 
 
